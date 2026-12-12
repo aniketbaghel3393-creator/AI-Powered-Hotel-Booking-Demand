@@ -1,4 +1,4 @@
-# AI-Powered Hotel Booking Demand Analysis
+# Hotel Booking Demand Analysis
 
 ## Project Overview
 
